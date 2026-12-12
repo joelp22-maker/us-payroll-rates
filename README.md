@@ -2,14 +2,14 @@
 
 State unemployment insurance (SUI, also called SUTA) taxable wage bases for 49 states,
 with the 2027 base for 38 of them; state minimum wages, with the rate from 1 January
-2027 for 13 states; and paid family and medical leave contribution rates and benefit
+2027 for 17 states; and paid family and medical leave contribution rates and benefit
 caps for 15 programmes. Every row carries the passage it was read from, the URL of that
 page and the date it was last read.
 
 | File | Rows | What a row is |
 |---|---|---|
 | [`ui-taxable-wage-bases.csv`](ui-taxable-wage-bases.csv) | 49 | one state: the wage base for `year`, the 2027 base, new-employer, minimum and maximum rates |
-| [`minimum-wage-2027.csv`](minimum-wage-2027.csv) | 21 | one rate announced for 1 January 2027, by state, region and kind of worker |
+| [`minimum-wage-2027.csv`](minimum-wage-2027.csv) | 26 | one rate announced for 1 January 2027, by state, region and kind of worker |
 | [`minimum-wage.csv`](minimum-wage.csv) | 60 | one state or region: the hourly rate the source stated on the `checked` date |
 | [`paid-family-leave.csv`](paid-family-leave.csv) | 15 | one state programme: contribution rates, weekly benefit caps, leave lengths |
 
