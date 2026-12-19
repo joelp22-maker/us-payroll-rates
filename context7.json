@@ -1,0 +1,5 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "us-payroll-rates",
+  "description": "US state minimum wages, unemployment insurance (SUI/SUTA) taxable wage bases for 2026 and 2027, and paid family leave rates, each with its source quote"
+}

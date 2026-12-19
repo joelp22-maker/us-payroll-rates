@@ -1,7 +1,7 @@
 # US state payroll figures as CSV: SUI taxable wage bases 2026 and 2027, minimum wages, paid family leave
 
 State unemployment insurance (SUI, also called SUTA) taxable wage bases for 49 states,
-with the 2027 base for 40 of them; state minimum wages, with the rate from 1 January
+with the 2027 base for 44 of them; state minimum wages, with the rate from 1 January
 2027 for 19 states; and paid family and medical leave contribution rates and benefit
 caps for 15 programmes. Every row carries the passage it was read from, the URL of that
 page and the date it was last read.
